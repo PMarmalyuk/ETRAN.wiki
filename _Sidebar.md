@@ -18,6 +18,9 @@
   - [[Core Methods]]
   - [[Class-Dependent Functions]]
   - [[Independent Functions]]
+* Application Logic
+  - [[Initialisation]]
+  - ...
 * GUI
   - [[Layout]]
   - [[Static Parts]]
