@@ -1,0 +1,1 @@
+Describe parts of GUI with illustrations
