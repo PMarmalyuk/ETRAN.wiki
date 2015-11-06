@@ -9,13 +9,13 @@
 ***
 
 **Technical documentation**
-* [[Classes]]
+* Classes
   - [[Class Diagram]]
   - [[Classes Description]]
-* [[Methods and Functions]]
+* Methods and Functions
   - [[Core Methods]]
   - [[Independent Functions]]
-* [[GUI]]
+* GUI
   - [[Components Hierarchy]]
   - [[3rd Party Components]]
   - [[Original Components]]
