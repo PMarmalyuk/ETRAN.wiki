@@ -2,10 +2,9 @@
 * Getting Started
  -  [[ETRAN Prerequisites]]
  -  [[ETRAN Installation]]
- -  [[ETRAN Use Cases]]
- -  [[ETRAN User Guide]]
-
 * [[Features]]
+* [[Use Cases]]]]
+* [[User Guide]]
 
 ***
 
