@@ -18,6 +18,7 @@
   - [[Core Methods]]
   - [[Independent Functions]]
 * GUI
+  - [[Layout]]
   - [[Components Hierarchy]]
   - [[3rd Party Components]]
   - [[Original Components]]
