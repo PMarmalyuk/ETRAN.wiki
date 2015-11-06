@@ -16,9 +16,11 @@
  - [[Data Model Diagram]]
 * Methods and Functions
   - [[Core Methods]]
+  - [[Class-Dependent Functions]]
   - [[Independent Functions]]
 * GUI
   - [[Layout]]
-  - [[Components Hierarchy]]
+  - [[Static Parts]]
+  - [[Dynamic Parts]]
   - [[3rd Party Components]]
   - [[Original Components]]
