@@ -1,4 +1,4 @@
-**User documentation**
+**User Documentation**
 * Getting Started
  -  [[ETRAN Prerequisites]]
  -  [[ETRAN Installation]]
@@ -8,7 +8,7 @@
 
 ***
 
-**Technical documentation**
+**Technical Documentation**
 * Classes
   - [[Class Diagram]]
   - [[Classes Description]]
