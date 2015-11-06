@@ -19,7 +19,7 @@
   - [[Class-Dependent Functions]]
   - [[Independent Functions]]
 * Application Logic
-  - [[Initialisation]]
+  - [[Initialization]]
   - ...
 * GUI
   - [[Layout]]
