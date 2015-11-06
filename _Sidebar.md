@@ -3,7 +3,7 @@
  -  [[ETRAN Prerequisites]]
  -  [[ETRAN Installation]]
 * [[Features]]
-* [[Use Cases]]]]
+* [[Use Cases]]
 * [[User Guide]]
 
 ***
