@@ -12,6 +12,8 @@
 * Classes
   - [[Class Diagram]]
   - [[Classes Description]]
+* Data Structure
+ - [[Data Model Diagram]]
 * Methods and Functions
   - [[Core Methods]]
   - [[Independent Functions]]
