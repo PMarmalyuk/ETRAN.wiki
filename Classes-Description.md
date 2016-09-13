@@ -1,5 +1,0 @@
-* Base classes of main entities: [[Experiment]], [[Trial]], [[Subject]], [[Factor]], [[Stimulus]], [[AOI]], [[RawDataRecord]], [[DataRecord]]
-* Classes for eye data objects: [[TimeSamples]], [[FrameSamples]], [[TrajectorySamples]], [[PupilSamples]], [[OtherSamples]], [[FilterMarkers]], [[EventMarkers]], [[FixationsData]], [[SaccadesData]], [[GlissadesData]], [[SmoothPursuitsData]], [[BlinksData]], [[AdditionalEventData]], [[EyesData]], [[AOISequence]], [[AOITransMatrix]], [[AOIStatsVector]]
-* Classes for lists and tables: [[Experiments]], [[Trials]], [[Subjects]], [[AvailableFactors]], [[Factors]], [[FactorsData]], [[Stimuli]], [[AOISet]], [[AOISets]], [[TAS]], [[RawDataRecords]], [[DataSample]], [[Parsers]], [[Filters]], [[Smoothers]], [[Detectors]], [[EventAnalyzers]], [[ParamEstimators]], [[SubFunctions]]
-* Classes for options and settings: [[ReadSettings]], [[AvailableDataFields]], [[DataFieldNames]], [[HeaderKeys]], [[RawDataSettings]], [[Conditions]]
-* Classes for operators: [[Parser]], [[Filter]], [[Smoother]], [[Detector]], [[EventAnalyzer]], [[ParamEstimator]], [[SubFunction]]
